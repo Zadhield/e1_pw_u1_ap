@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="./estilos/estilo.css">
+    <script src="./JavaScript/formulario.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>Formulario</header>
+        <nav></nav>
+        <section>
+            <form>
+                <div class="formulario">
+                    <p type="Canton">
+                        <input id="id_canton" type="text" placeholder="Canton">
+                    </p>
+                    <p type="Provincia">
+                        <input id="id_provincia" type="text" placeholder="Provincia">
+                    </p>
+                </div>
+            </form>
+            <button onclick="guardar()">Guardar</button>
+            <div class="table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Canton</th>
+                            <th>Provincia</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablebody"></tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

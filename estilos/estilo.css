@@ -1,0 +1,23 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+p::before{
+    content: attr(type);
+    display: block;
+}
+
+.formulario{
+    border-radius: 5px;
+    border: solid rgb(10, 153, 219);
+    padding: 20px;
+}
+
+.table{
+    display:flex ;
+    border:solid ;
+    gap: 35px;
+}
